@@ -14,7 +14,8 @@ This repository is the public home for Terminalis releases and community feedbac
 
 [Download the latest release](https://github.com/achekulaev/terminalis.app/releases/latest) ·
 [Report a bug](https://github.com/achekulaev/terminalis.app/issues/new?title=%5BBug%5D%20) ·
-[Request a feature](https://github.com/achekulaev/terminalis.app/issues/new?title=%5BFeature%20request%5D%20)
+[Request a feature](https://github.com/achekulaev/terminalis.app/issues/new?title=%5BFeature%20request%5D%20) ·
+[Support Terminalis on Patreon](https://www.patreon.com/terminalis)
 
 ## What Terminalis does
 
